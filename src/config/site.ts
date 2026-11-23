@@ -94,9 +94,11 @@ export const site = {
     url: 'https://debrief.geofare.dk/',
   },
   company: {
+    // The registered name, as the footer's copyright gives it.
+    legalName: 'geofare ApS',
     street: '[street address]',
     postalTown: '[postcode and town]',
-    cvr: '46811461',
+    cvr: '46945395',
     email: 'hej@geofare.dk',
     linkedin: 'https://www.linkedin.com/company/geofare',
     // Where "Book an introductory call" in the contact section leads.

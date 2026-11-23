@@ -27,7 +27,7 @@ export function copyPattern(s: string, whole = false): RegExp {
 
 /**
  * The footer's one line, built from the fixture's fragments in their order, each a sentence:
- * "Imprint. © 2026 geofare. CVR [number]." The year is the year of the build.
+ * "Imprint. © 2026 geofare ApS. CVR [number]." The year is the year of the build.
  */
 export function footerLinePattern(fragments: string[], year = new Date().getFullYear()): RegExp {
   return copyPattern(fragments.map((fragment) => `${fragment.replace('{year}', String(year))}.`).join(' '), true);

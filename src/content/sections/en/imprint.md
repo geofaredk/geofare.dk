@@ -2,11 +2,11 @@
 title: Imprint
 ---
 
-geofare Danmark\
+geofare Danmark ApS\
 Niklas Jordan\
 Kardemommevej 7\
 6300 Gråsten
 
 E-Mail: hej@geofare.dk
 
-CVR-nr. 46811461
+CVR-nr. 46945395

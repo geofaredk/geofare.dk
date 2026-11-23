@@ -375,7 +375,7 @@ for (const width of [360, 1280]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
     const footer = page.locator('footer');
-    await expect(footer).toContainText(`© ${new Date().getFullYear()} geofare.`);
+    await expect(footer).toContainText(`© ${new Date().getFullYear()} geofare ApS.`);
     // Link, copyright and CVR stand on one line; there is no address.
     const text = footer.locator('p');
     await expect(text).toHaveCount(1);

@@ -27,15 +27,15 @@ describe('copyPattern', () => {
 
 describe('footerLinePattern', () => {
   it('accepts the placeholder and a real number', () => {
-    expect('Imprint. © 2026 geofare. CVR [number].').toMatch(line);
-    expect('Imprint. © 2026 geofare. CVR 12345678.').toMatch(line);
-    expect('Imprint. © 2026 geofare. CVR 12 34 56 78.').toMatch(line);
+    expect('Imprint. © 2026 geofare ApS. CVR [number].').toMatch(line);
+    expect('Imprint. © 2026 geofare ApS. CVR 12345678.').toMatch(line);
+    expect('Imprint. © 2026 geofare ApS. CVR 12 34 56 78.').toMatch(line);
   });
 
   it('rejects a blanked CVR, another year, or anything before or after the line', () => {
-    expect('Imprint. © 2026 geofare. CVR .').not.toMatch(line);
-    expect('Imprint. © 2025 geofare. CVR 12345678.').not.toMatch(line);
-    expect('geofare, Vestergade 12, Denmark. Imprint. © 2026 geofare. CVR 12345678.').not.toMatch(line);
-    expect('Imprint. © 2026 geofare. CVR 12345678. Denmark.').not.toMatch(line);
+    expect('Imprint. © 2026 geofare ApS. CVR .').not.toMatch(line);
+    expect('Imprint. © 2025 geofare ApS. CVR 12345678.').not.toMatch(line);
+    expect('geofare, Vestergade 12, Denmark. Imprint. © 2026 geofare ApS. CVR 12345678.').not.toMatch(line);
+    expect('Imprint. © 2026 geofare ApS. CVR 12345678. Denmark.').not.toMatch(line);
   });
 });

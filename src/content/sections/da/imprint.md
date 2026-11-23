@@ -11,4 +11,4 @@ Kardemommevej 7\
 
 E-Mail: hej@geofare.dk
 
-CVR-nr. 46811461
+CVR-nr. 46945395
